@@ -1,0 +1,40 @@
+{
+  "deis": 4110,
+  "osm_farmacias": 2774,
+  "total": 6884,
+  "por_tipo": {
+    "Farmacia": 2774,
+    "Posta rural": 1116,
+    "Centro médico": 884,
+    "CESFAM": 605,
+    "Urgencia (SAPU/SAR)": 349,
+    "CECOSF": 302,
+    "Hospital": 235,
+    "Urgencia rural (SUR)": 179,
+    "Clínica": 152,
+    "Centro de especialidades": 135,
+    "Salud mental (COSAM)": 114,
+    "Consultorio": 17,
+    "Rehabilitación": 13,
+    "Centro de demencia": 9
+  },
+  "por_region": {
+    "Metropolitana": 2121,
+    "Valparaíso": 687,
+    "Biobío": 560,
+    "Maule": 542,
+    "La Araucanía": 540,
+    "Coquimbo": 497,
+    "Los Lagos": 490,
+    "O'Higgins": 410,
+    "Los Ríos": 230,
+    "Ñuble": 193,
+    "Antofagasta": 154,
+    "Atacama": 117,
+    "Arica y Parinacota": 108,
+    "Tarapacá": 94,
+    "Aysén": 71,
+    "Magallanes": 70
+  },
+  "con_telefono": 2714
+}

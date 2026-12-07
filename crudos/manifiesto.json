@@ -1,0 +1,21 @@
+{
+  "farmacias.json": {
+    "ok": false,
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://midas.minsal.cl/farmacia_v2/WS/getLocales.php'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  },
+  "farmacias_turno.json": {
+    "ok": false,
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://midas.minsal.cl/farmacia_v2/WS/getLocalesTurnos.php'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  },
+  "deis.csv": {
+    "ok": true,
+    "url": "https://datos.gob.cl/dataset/3bf4cf7c-f638-4735-9a01-f65faae4beca/resource/2c44d782-3365-44e3-aefb-2c8b8363a1bc/download/establecimientos_20261201.csv",
+    "modificado": "2026-12-02T02:00:08.352090",
+    "bytes": 2573247
+  },
+  "osm_farmacias.json": {
+    "ok": true,
+    "url": "https://overpass-api.de/api/interpreter",
+    "registros": 2840
+  }
+}
